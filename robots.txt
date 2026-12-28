@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://empressvic.github.io/empstech-website/sitemap.xml
