@@ -1,0 +1,5 @@
+document.querySelectorAll('.enq').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const t=[...new FormData(f)].map(([k,v])=>k+': '+v).join('\n');
+if(e.submitter&&e.submitter.value==='mail')location.href='mailto:Empstechgloballimited@gmail.com?subject=Project%20enquiry&body='+encodeURIComponent(t);else window.open('https://wa.me/2349080882237?text='+encodeURIComponent(t),'_blank','noopener')}));
+document.documentElement.classList.add('js');
+const o=new IntersectionObserver(a=>a.forEach(x=>x.isIntersecting&&x.target.classList.add('on')),{rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('section:not(.story)').forEach(e=>o.observe(e));
+const st=document.querySelector('.story');if(st){const e=st.querySelector('.e'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;const go=()=>{const r=st.getBoundingClientRect();e.style.setProperty('--p',still?1:Math.min(1,Math.max(0,(-r.top/(r.height-innerHeight)-.08)/.7)))};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);go()}
